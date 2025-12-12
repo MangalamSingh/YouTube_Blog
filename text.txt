@@ -1,0 +1,5 @@
+devDependencies are those dependencies which we require development environment we do not need nodemon in production because we do need
+to  refresh the code regularly and when we deploy the project devDependencies will not install which helps to decrese the module size
+
+
+by default express static object(public/uploads) aise hi nhi deti
